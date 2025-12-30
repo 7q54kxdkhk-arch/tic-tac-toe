@@ -1,0 +1,52 @@
+:root {
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1b1b1f;
+  background-color: #f5f3ef;
+
+  --color-bg: #f5f3ef;
+  --color-surface: #ffffff;
+  --color-text: #1b1b1f;
+  --color-text-muted: #4a4a57;
+  --color-border: #d6d2cc;
+  --color-accent: #ec784c;
+  --color-accent-contrast: #ffffff;
+  --shadow-soft: rgba(17, 17, 20, 0.12);
+
+  --space-sm: 0.5rem;
+  --space-lg: 1.5rem;
+  --radius-md: 10px;
+  --square-size: 4rem;
+  --font-size-md: 1.1rem;
+  --font-size-xl: 2rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+#root {
+  width: 100%;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.app h1 {
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}

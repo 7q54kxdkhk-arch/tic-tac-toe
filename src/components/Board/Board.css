@@ -1,0 +1,11 @@
+.board {
+  display: grid;
+  gap: var(--space-sm);
+  justify-content: center;
+}
+
+.board-row {
+  display: grid;
+  grid-template-columns: repeat(3, var(--square-size));
+  gap: var(--space-sm);
+}

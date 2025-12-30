@@ -1,0 +1,5 @@
+.status {
+  margin: 0.5rem 0 1.5rem;
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+}
